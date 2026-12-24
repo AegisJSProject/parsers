@@ -90,7 +90,7 @@
     "@shgysk8zer0/http-server": "^1.2.0",
     "@shgysk8zer0/importmap": "^1.10.1",
     "eslint": "^10.0.3",
-    "rollup": "^4.62.0"
+    "rollup": "^5.1.0"
   },
   "dependencies": {
     "@aegisjsproject/sanitizer": "^0.3.0",
